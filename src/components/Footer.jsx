@@ -14,17 +14,17 @@ export const Footer = () => {
       <p style={{ marginBottom: "10px" }}>
         📞 Kontakt:{" "}
         <a
-          href="tel:0652440990"
+          href="tel:0658827965"
           style={{ color: "#FFD700", textDecoration: "none" }}
         >
-          0652440990
+          0658827965
         </a>{" "}
         |{" "}
         <a
-          href="tel:0653070330"
+          href="tel:0658827965"
           style={{ color: "#FFD700", textDecoration: "none" }}
         >
-          0653070330
+          0658827965
         </a>
       </p>
 
