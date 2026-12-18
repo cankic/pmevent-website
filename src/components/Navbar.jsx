@@ -25,7 +25,7 @@ export const Navbar = () => {
         <a href="#reviews" style={{ color: "#fff", textDecoration: "none" }}>Utisci</a>
       </div>
       <a
-        href="tel:0652440990"
+        href="tel:0658827965"
         style={{
           padding: "10px 20px",
           borderRadius: "8px",
