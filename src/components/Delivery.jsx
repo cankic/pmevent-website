@@ -27,7 +27,7 @@ export const Delivery = () => {
       <p>
         Dostava se vrši na teritoriji Niša i okoline (do 30km). U cenu je uračunata montaža i demontaža stolova. Za dalja mesta posebni upit i dogovor.
       </p>
-      <p>Kontakt: 065/30-70-330</p>
+      <p>Kontakt: 0658827965</p>
       <p>Vaš, PM EVENT</p>
     </section>
   );
